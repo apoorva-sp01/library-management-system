@@ -1,0 +1,24 @@
+# .gitignore for Spring Boot (Java) backend
+/target/
+/.classpath
+/.project
+/.settings/
+*.iml
+*.log
+*.tmp
+*.swp
+.DS_Store
+*.bak
+*.orig
+*.rej
+*.sublime-workspace
+*.sublime-project
+*.idea/
+*.vscode/
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+
+# Ignore sensitive files
+application.properties
